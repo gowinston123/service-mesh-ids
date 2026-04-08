@@ -1,0 +1,16 @@
+# Wasm 빌드 결과물
+wasm-plugin/plugin.wasm
+wasm-plugin/plugin.wasm.tar.gz
+wasm-plugin/model.onnx
+wasm-plugin/test_onnx.go
+
+# Python
+__pycache__/
+*.pyc
+ml-model/isolation_forest.onnx
+
+# 기타
+.DS_Store
+
+# 벤치마크 결과
+benchmark_*.txt
